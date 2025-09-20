@@ -1,0 +1,280 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+    /*0000000000 start 000000000000*/
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 40px 10px 40px;
+    align-items: baseline;
+    height:70px;
+    box-shadow: rgb(238,238,238) 2px 1px 2px;
+}
+
+.log{
+    display: flex;
+    width: 150px;
+    height: 20px;
+    justify-content: center;
+    height:60px;
+    padding: 20px 10px;
+    
+}
+
+.five img{
+    height:20px;
+    width:20px;
+
+}
+
+.five{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 15px;
+}
+
+.five a{
+    color:#424242;
+    
+    text-decoration: none;
+}
+
+/*000000000000000hero section start0000000000000000000000*/
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height:600px;
+}
+.invest{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin:30px 0px;
+    font-weight:lighter;
+    gap:20px;
+    color: #424242;
+}
+
+button{
+    width:180px;
+    height:50px;
+    text-align: center;
+    background-color: #387ed1;
+    color:white;
+    border-radius: 6px;
+    margin-top: 25px;
+    font-size: large;
+    border:solid;
+}
+
+.invest p{
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+}
+
+.next{
+    display: flex;
+    gap:10px;
+    justify-content: space-between;
+}
+
+.info{
+    display: flex;
+    width: 40%;
+    flex-direction: column;
+    gap:30px;
+    padding-left: 50px;
+    height:600px;
+}
+
+.to{
+    font-size:25px;
+    font-weight:500;
+    padding-top: 30px;
+    color: #424242;
+}
+
+.deets{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+
+.eco{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    padding-top: 30px;
+    height:600px;
+}
+
+.eco img{
+    height:500px;
+    width:600px;
+}
+
+h5{
+    display: block;
+    font-size: large;
+    color: #424242;
+    line-height: 1.6;
+}
+
+.d1 p{
+    color: #666;
+}
+
+.d1{
+    height:90px;
+}
+
+.explore{
+    display: flex;
+    justify-content: center;
+    gap:40px;
+    margin-top: 30px;
+}
+
+a{
+    color:#387ed1;
+    font-weight: 500;
+}
+
+.news{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    padding:60px 0px 100px 0px; 
+    width:100%;
+}
+
+.news img{
+    height: 50px;
+}
+
+/*0000000000000pricing000000000000000*/
+
+.pricing{
+    display: flex;
+    justify-content: center;
+    gap:50px;
+}
+
+.pimg img{
+    height: 150px;
+    width:100px;
+}
+
+.pimg{
+    display: flex;
+    padding-bottom: 120px;
+    padding-top: 20px;
+}
+
+.pimg p{
+    display: flex;
+    align-items: center;
+    font-size: x-small;
+    color: #424242;
+}
+
+.txt{
+    width:40%;
+    display: flex;
+    padding:20px 0px 20px 20px;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.txt p{
+    color: #424242;
+}
+
+/*000000000000  varsity   00000000000000000000*/
+
+.varsity{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+}
+
+.vtxt{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap:30px;
+    width:50%;
+    padding:30px 30px 0px 0px;
+}
+
+.vimg{
+    width:50%;
+    padding: 30px 0px 0px 30px;
+    height:400px; 
+}
+
+.vtxt p{
+    color:#424242;
+}
+
+/*0000000000 varisty over 0000000000000*/
+
+.open{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top:120px;
+    padding-bottom: 100px;
+    gap:10px;
+}
+
+.open p{
+    color: #424242;
+} 
+ 
+/*00000000 footer 000000000*/
+
+.footer{
+    padding: 30px 60px 30px 90px;
+    background-color: #fbfbfb;
+    display: flex;
+    align-items: flex-start;
+    gap:65px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer h5{
+    color: #424242;
+    font-size: 18px;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+li{
+    color: #666;
+    font-size: small;
+}
+
+.acc,.support,.quick,.company{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
